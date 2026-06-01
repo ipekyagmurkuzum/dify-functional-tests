@@ -1,0 +1,25 @@
+# Environment variables (never commit real credentials)
+.env
+
+# Test reports and artifacts
+reports/
+test-results/
+playwright-report/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
